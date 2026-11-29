@@ -69,6 +69,12 @@ type = "shell"
 command = "bash ~/.config/herdr/scripts/join_pane.sh"
 
 [[keys.command]]
+key = "prefix+n"
+type = "shell"
+command = "bash ~/.config/herdr/scripts/new_nvim_tab.sh"
+description = "open nvim in a new tab"
+
+[[keys.command]]
 key = "prefix+q"
 type = "plugin_action"
 command = "rmarganti.herdr-pluck.pluck"
